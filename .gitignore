@@ -1,0 +1,49 @@
+# Dependencies
+node_modules/
+/frontend/node_modules/
+/frontend/.next/
+/frontend/out/
+/frontend/build/
+
+# Python Virtual Environments & Packages
+venv/
+.venv/
+env/
+ENV/
+/backend/venv/
+/backend/.venv/
+
+# Python Caches & Compiled files
+__pycache__/
+*.py[cod]
+*$py.class
+/backend/*__pycache__*
+
+# Local Database (SQLite)
+db.sqlite3
+/backend/db.sqlite3
+
+# Django migrations (optional to ignore, usually we keep schema but ignore database)
+# If you want to keep migrations but ignore sqlite, keep this comment.
+
+# Media files / uploads (optional - usually user uploads are ignored in production)
+# /backend/media/
+
+# Environment configurations
+.env
+.env.local
+.env.development.local
+.env.test.local
+.env.production.local
+*.env
+
+# IDE / System files
+.idea/
+.vscode/
+*.suo
+*.ntvs*
+*.njsproj
+*.sln
+*.swp
+.DS_Store
+Thumbs.db
