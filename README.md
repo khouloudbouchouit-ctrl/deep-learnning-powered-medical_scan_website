@@ -4,7 +4,7 @@
 University of Abdelhamid Mehri - Constantine 2  
 Faculty of NTIC, Department of IFA (Computer Science)
 
-**Authors:** Mouatsi Moudjib Errahmane, Chebil Abderrahmane, Bouchout Basmala Khouloud  
+**Authors:** Bouchout Basmala Khouloud and 2 others  
 **Supervisor:** Dr. Rayene Meghlaoui
 
 ---
